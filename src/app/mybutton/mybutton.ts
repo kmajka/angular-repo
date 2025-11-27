@@ -1,4 +1,4 @@
-import {Component, Input, Output, EventEmitter} from '@angular/core';
+import {Component, Input, Output, EventEmitter, output} from '@angular/core';
 
 @Component({
   selector: 'app-mybutton',
@@ -9,7 +9,8 @@ import {Component, Input, Output, EventEmitter} from '@angular/core';
 export class Mybutton {
   @Input() title!:string;
   @Input() rangeNumber!: number;
-  @Output() select = new EventEmitter();
+  //@Output() select = new EventEmitter();
+  select = output<number>();
 
   numberToDisplay!: number;
   formatNumberToDisplay!: string;
